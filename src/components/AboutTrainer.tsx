@@ -6,14 +6,14 @@ export function AboutTrainer() {
       <div className="max-w-5xl mx-auto">
         <div className="flex flex-col md:flex-row items-center gap-12">
           <div className="w-full md:w-1/2">
-            <div className="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl bg-gray-100">
-              <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-              {/* Placeholder for trainer image */}
-              <div className="absolute inset-0 flex items-center justify-center text-gray-400">
-                <span className="text-lg font-medium">Trainer Image</span>
-              </div>
+            <div className="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl">
+              <img 
+                src="/transformation.png" 
+                alt="Personal Transformation - Before and After" 
+                className="w-full h-full object-cover"
+              />
               
-              <div className="absolute bottom-6 left-6 text-white">
+              <div className="absolute bottom-6 left-6 text-white bg-black/50 backdrop-blur-sm px-4 py-3 rounded-lg">
                 <p className="font-bold text-xl">Your Coach</p>
                 <p className="opacity-90">Fat Loss Specialist</p>
               </div>
